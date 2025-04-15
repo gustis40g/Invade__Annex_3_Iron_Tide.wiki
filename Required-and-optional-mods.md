@@ -44,7 +44,7 @@ Required mods, you have to have these loaded to be able to connect to the server
 [**LAMBS Danger**](https://steamcommunity.com/sharedfiles/filedetails/?id=1858075458)
 
 ## Optional Mods
-Client sided mods which are not required but allowed to be used. Only use one sound mod at a time (except Enhanced Soundscape, which enhances all of them)
+Client sided mods which are not required but allowed to be used. Only use ShackTac OR DUI and one sound mod at a time (except Enhanced Soundscape, which enhances all of them), otherwise they will conflict with each other.
 
 [**ZEC - Zeus and Eden Templates / Building Compositions**](https://steamcommunity.com/sharedfiles/filedetails/?id=642912021) This mod is only for those using Zeus.
 

@@ -1,5 +1,7 @@
 # Here's the mods required by Iron Tide along with the optional mods allowed.
-If you just want ready to use presets, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.Gustis.preset.html) is the preset I personally use, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.required.mods.html) is a preset with only the required mods, and [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.optional.mods.html) is a preset with all optional mods available (do not actually play with this one, you will have several mods conflicting with each other and won't have the required mods. Once you have downloaded the preset file simply drag it into the launcher to automatically download the mods and load them.
+If you just want ready to use presets, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.Gustis.preset.html) is the preset I personally use, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.required.mods.html) is a preset with only the required mods, and [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.optional.mods.html) is a preset with all optional mods available (do not actually play with this one). 
+
+Once you have downloaded the preset file simply drag it into the launcher to automatically download the mods and load them.
 ## Required Mods
 Required mods, you have to have these loaded to be able to connect to the server.
 

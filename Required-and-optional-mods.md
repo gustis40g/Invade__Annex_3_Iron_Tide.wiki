@@ -77,7 +77,8 @@ Client sided mods which are not required but allowed to be used. Only use ShackT
 [**JSRS SOUNDMOD 2025 Beta - RC2.2**](https://steamcommunity.com/sharedfiles/filedetails/?id=3407948300) A updated version of JSRS, all sounds remastered and overall sounds a lot better than original JSRS, but some sounds are still altered and some sounds a mixed poorly. Hence why it's still in beta.
 
 [**JSRS SOUNDMOD 2025 Beta - AiO Compat Files RC2.2**](https://steamcommunity.com/sharedfiles/filedetails/?id=3407970596) A modded compat for JSRS 2025.
-[**SigSound ArmA 3**](https://steamcommunity.com/sharedfiles/filedetails/?id=1181005146) A sound mod, in my opinion the gunfire sounds pretty bad, but weapon reloads can be pretty satisfying if you like the more clicky weapon sounds. Doesn't modify any engine sounds.
+
+[**SigSound ArmA 3**](https://steamcommunity.com/sharedfiles/filedetails/?id=1181005146) A sound mod, IMO the gunfire sounds pretty bad, but weapon reloads can be pretty satisfying if you like the more clicky weapon sounds. Doesn't modify any vehicle sounds.
 
 [**Enhanced Soundscape**](https://steamcommunity.com/sharedfiles/filedetails/?id=825179978) A sound mod which is compatible with all other sound mods. Doesn't actually alter any sounds, but instead simulates the bouncing of sound waves, especially noticeably next to mountains and in urban areas.
 

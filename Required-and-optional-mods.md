@@ -1,5 +1,5 @@
 # Here's the mods required by Iron Tide along with the optional mods allowed.
-If you just want ready to use presets, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.Gustis.preset.html) is the preset I personally use, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.required.mods.html) is a preset with only the required mods, and [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.optional.mods.html) is a preset with all optional mods available (do not actually play with this one). 
+If you just want ready to use presets, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.Gustis.preset.html) is the preset I personally use, [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.required.mods.html) is a preset with only the required mods, and [here](https://github.com/gustis40g/modlists/releases/download/Modlist/Arma.3.Preset.Iron.Tide.optional.mods.html) is a preset with all optional mods available (_do not actually play with this one_). 
 
 Once you have downloaded the preset file simply drag it into the launcher to automatically download the mods and load them.
 ## Required Mods
@@ -46,7 +46,7 @@ Required mods, you have to have these loaded to be able to connect to the server
 [**LAMBS Danger**](https://steamcommunity.com/sharedfiles/filedetails/?id=1858075458)
 
 ## Optional Mods
-Client sided mods which are not required but allowed to be used. Only use ShackTac OR DUI and one sound mod at a time (except Enhanced Soundscape, which enhances all of them), otherwise they will conflict with each other.
+Client sided mods which are not required but allowed to be used. Only use **ShackTac** _OR_ **DUI** and one sound mod at a time (_except Enhanced Soundscape, which works with everything_), otherwise they will conflict with each other.
 
 [**ZEC - Zeus and Eden Templates / Building Compositions**](https://steamcommunity.com/sharedfiles/filedetails/?id=642912021) This mod is only for those using Zeus.
 
